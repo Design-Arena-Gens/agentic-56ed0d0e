@@ -1,0 +1,11 @@
+{
+  "name": "Mobile App Starter",
+  "short_name": "Starter",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0ea5e9",
+  "description": "Installable mobile web app starter",
+  "scope": "/",
+  "orientation": "portrait"
+}
